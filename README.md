@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Planzer.io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://planzer.io/
+Planzer.io is a daily planner app that combines native tasks, calendar planning, time‑blocking, focus modes and integrates with 19 third‑party tools. It helps users organize tasks, schedule time slots, and sync everything to their calendars, offering a free plan with no credit‑card required and premium features for advanced productivity.
+
+**Areas:** Company · Productivity · Planner · Calendar · Time-Blocking
+
+## Planzer.io on APIs.io
+
+Everything profiled for Planzer.io is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/planzer-io/](https://apis.io/providers/planzer-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Planzer.io Account API](https://apis.io/apis/planzer-io/planzer-io-account-api/) — The Account API from Planzer.io, for account.
+- [Planzer.io Projects and tags API](https://apis.io/apis/planzer-io/planzer-io-projects-and-tags-api/) — The Projects and tags API from Planzer.io, for projects and tags.
+- [Planzer.io Tasks API](https://apis.io/apis/planzer-io/planzer-io-tasks-api/) — The Tasks API from Planzer.io, for tasks.
+- [Planzer.io Webhooks API](https://apis.io/apis/planzer-io/planzer-io-webhooks-api/) — Planzer POSTs `{ "event": "task.created", "created_at": "…", "data": <Task> }` as JSON to your https URL as soon as the event happens. Answer 410 Gone to…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Planzer Io Webhooks](https://apis.io/asyncapis/planzer-io/planzer-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Planzer.io Agentic Access](https://apis.io/agentic-access/planzer-io/planzer-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Me](https://apis.io/schemas/planzer-io/planzer-io-me/)
+- [NewTask](https://apis.io/schemas/planzer-io/planzer-io-new-task/)
+- [Project](https://apis.io/schemas/planzer-io/planzer-io-project/)
+- [Tag](https://apis.io/schemas/planzer-io/planzer-io-tag/)
+- [Task](https://apis.io/schemas/planzer-io/planzer-io-task/)
+- [Webhook](https://apis.io/schemas/planzer-io/planzer-io-webhook/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Planzer Io Context](https://apis.io/jsonld/planzer-io/planzer-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Planzer.io API Rules](https://apis.io/rules/planzer-io/planzer-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Planzer.io Authentication](https://apis.io/security/planzer-io/planzer-io-authentication/)
+- [Planzer.io Domain Security](https://apis.io/security/planzer-io/planzer-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Planzer.io Plans Pricing](https://apis.io/plans/planzer-io/planzer-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://planzer.io/)
+- [Documentation](https://help.planzer.io/)
+- [Getting started](https://help.planzer.io/c/getting-started)
+- [API reference](https://api.planzer.io/docs)
+- [Pricing](https://planzer.io/pricing/)
+- [Sign up](https://app.planzer.io/register)
+- [Support](https://help.planzer.io)
+- [Blog](https://planzer.io/blog/)
+- [Security](https://planzer.io/security/)
+- [Terms of service](https://planzer.io/terms-and-conditions/)
+- [Privacy policy](https://planzer.io/privacy-policy/)
+
+## API Evangelist rating
+
+**Kin Score 61.6** — strong · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.7 |
+| Contract quality | 67.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 63.7 |
+
+**Agent readiness 53.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | unknown |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/planzer-io/](https://apis.io/providers/planzer-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Planzer.io: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/planzer-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
